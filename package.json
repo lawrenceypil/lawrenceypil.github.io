@@ -6,7 +6,9 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "tinacms dev -c \"bundle exec jekyll serve\"",
-    "build": "tinacms build && bundle exec jekyll build"
+    "build": "tinacms build && bundle exec jekyll build",
+    "verify-links": "node scripts/verifyLinks.mjs",
+    "test:links": "node --test scripts/testLinkVerifier.mjs"
   },
   "keywords": [],
   "author": "Lawrence Ypil",
