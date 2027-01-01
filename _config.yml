@@ -1,6 +1,7 @@
 ---
 url: https://lawrenceypil.com
 email: lawrence.ypil@gmail.com
+timezone: Asia/Singapore  # GMT+8, so site.time (footer year) matches the Jan 1 cron build
 
 collections:
   pages:
